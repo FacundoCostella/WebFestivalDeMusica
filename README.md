@@ -1,4 +1,5 @@
 # TechnoFestivalMDZ - Techno & House Festival
+Proyecto creado con fines de estudio (Curso de Desarrollo Web).
 
 Link de la página: https://technofestivalmdz.netlify.app/
 
@@ -215,13 +216,4 @@ npm install -g sass
 # Compila y observa cambios
 sass --watch src/scss/app.scss:build/css/app.css
 ```
-
----
-## Consideraciones
----
-
-Proyecto creado con fines educativos (Curso Udemy).
-
----
-
 **Desarrollado con HTML5, JavaScript vanilla y SCSS**
